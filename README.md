@@ -1,5 +1,5 @@
 # Psyche Diffuse — small-scale text diffusion for a psychology assistant
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22035466.svg)](https://doi.org/10.5281/zenodo.22035466)
 Code, evaluation artifacts, and paper for the preprint:
 
 > **Small-Scale Text Diffusion for a Psychology Assistant: A Discrete-Diffusion Pipeline, a Blind-Annotation Retraction, and an Honest Data-Bound Scaling Null** — Denis Kim, 2026. [`paper/preprint.pdf`](paper/preprint.pdf)
